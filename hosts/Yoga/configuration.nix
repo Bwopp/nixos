@@ -121,8 +121,8 @@
             };
           };
           widget."lockscreen-widget-0000000000000001" = {
-            box_height = 128.0;
-            box_width = 208.0;
+            box_height = 96.0;
+            box_width = 384.0;
             cx = 874.0;
             cy = 290.5;
             enabled = true;
