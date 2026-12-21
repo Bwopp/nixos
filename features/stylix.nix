@@ -29,6 +29,7 @@ in
           stylix = {
             enable = true;
             overlays.enable = false;
+            enableReleaseChecks = false;
             base16Scheme = "${pkgs.base16-schemes}/share/themes/${cfg.scheme}.yaml";
             cursor = {
               name = "breeze_cursors";

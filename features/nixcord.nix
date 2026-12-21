@@ -8,11 +8,10 @@
       {
         programs.nixcord = {
           enable = true;
-          discord = {
+          discord.electron = {
             enable = true;
             krisp.enable = true;
-            vencord.enable = false;
-            equicord.enable = true;
+            clientMod = "equicord";
           };
           legcord.enable = false;
           config = {
@@ -36,7 +35,6 @@
               fakeNitro.enable = true;
               fixImagesQuality.enable = true;
               fixSpotifyEmbeds.enable = true;
-              fixYoutubeEmbeds.enable = true;
               forceOwnerCrown.enable = true;
               gameActivityToggle.enable = true;
               imageZoom.enable = true;
@@ -64,7 +62,6 @@
               splitLargeMessages.enable = true;
               translate.enable = true;
               whosWatching.enable = true;
-              youtubeAdblock.enable = true;
             };
           };
           extraConfig.plugins = {

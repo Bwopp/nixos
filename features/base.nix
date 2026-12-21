@@ -1,8 +1,6 @@
 { inputs, pkgs, ... }:
 {
-  imports = [
-    inputs.lix-module.nixosModules.default
-  ];
+  nix.package = inputs.lix.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
   nixpkgs.config.allowUnfree = true;
 
