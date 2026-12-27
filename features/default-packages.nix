@@ -24,7 +24,6 @@
       fastfetch
       qbittorrent
       nixd
-      devenv
       ungoogled-chromium
       libreoffice
       libheif

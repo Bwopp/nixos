@@ -30,7 +30,7 @@ in
         extraConfig."51-dac-format" = {
           "monitor.alsa.rules" = [
             {
-              matches = [ { "node.name" = "~alsa_output.usb-*"; } ];
+              matches = [ { "node.name" = "~alsa_output.usb-FIIO_SNOWSKY_Melody*"; } ];
               actions.update-props = {
                 "audio.format" = "S32LE";
               };

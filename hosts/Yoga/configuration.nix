@@ -173,7 +173,7 @@
 
   # da kernel
   boot = {
-    kernelPackages = pkgs.linuxPackages_zen;
+    kernelPackages = pkgs.linuxPackages_latest;
     initrd.kernelModules = [
       "i915"
       "btrfs"
