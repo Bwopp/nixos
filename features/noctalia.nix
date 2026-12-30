@@ -15,6 +15,10 @@ in
 
   config = lib.mkIf cfg.enable {
     security.polkit.enablePkexecWrapper = true;
+    nix.settings = {
+      extra-substituters = [ "https://noctalia.cachix.org" ];
+      extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
+    };
     home-manager.sharedModules = [
       inputs.noctalia.homeModules.default
       { disabledModules = [ "programs/noctalia" ]; }
@@ -389,14 +393,14 @@ in
                 source = [
                   {
                     enabled = true;
-                    kind = "git";
-                    location = "https://github.com/noctalia-dev/official-plugins";
+                    kind = "path";
+                    location = "${inputs.noctalia-plugins}";
                     name = "official";
                   }
                   {
                     enabled = true;
-                    kind = "git";
-                    location = "https://github.com/noctalia-dev/community-plugins";
+                    kind = "path";
+                    location = "${inputs.noctalia-community-plugins}";
                     name = "community";
                   }
                 ];
