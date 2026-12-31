@@ -195,11 +195,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798573129,
-        "narHash": "sha256-+akzL40jdH0rJhOE1eeWabsnyaHXvb7yHxktn0v2xb4=",
+        "lastModified": 1798625128,
+        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
+        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
         "type": "github"
       },
       "original": {
@@ -276,11 +276,11 @@
         "pre-commit-hooks": "pre-commit-hooks"
       },
       "locked": {
-        "lastModified": 1798491905,
-        "narHash": "sha256-6DwXW+jgst5GujA49PtMFYOL6sZeVVkWXAnC3rEBTpY=",
+        "lastModified": 1798655118,
+        "narHash": "sha256-3nRMTicuaIFvhvGZyrzIhhCU/XhkT/2DVvCkEzQl4HQ=",
         "ref": "refs/heads/main",
-        "rev": "02216aabd3b7d41e996f199a090a832d777434ed",
-        "revCount": 19771,
+        "rev": "20911158bcabed3ed545cd8953e822b6de607ddd",
+        "revCount": 19777,
         "type": "git",
         "url": "https://git.lix.systems/lix-project/lix"
       },
@@ -354,11 +354,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798526405,
-        "narHash": "sha256-OgXi7QaWOB+2s6Cu9Ly8dgUA5SN24Tl1ui/ajO8lzhk=",
+        "lastModified": 1798696163,
+        "narHash": "sha256-TTdV4IwAt4lq9yNdW9gTdy5sL5ZnSg8hflCc/GTOlE0=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "ef931db0ac3222c073a485ea365ff017488e8ab0",
+        "rev": "145611b0b816a6bff1317716e2010e14a74e6fef",
         "type": "github"
       },
       "original": {
@@ -512,11 +512,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1798465808,
-        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "lastModified": 1798585937,
+        "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
         "type": "github"
       },
       "original": {
@@ -703,11 +703,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1798585472,
-        "narHash": "sha256-ich2390EXakUHxJhjnX/5OnTgtGdnAbjVsKV+VM3fUE=",
+        "lastModified": 1798697226,
+        "narHash": "sha256-Vkowb6hELElGQ29har+BPTSujN38Wg/PVtYNtZFgn6g=",
         "owner": "sonorahq",
         "repo": "sonora",
-        "rev": "87297e792eca0f80c6d802e9894d124bb9eabe44",
+        "rev": "725b7c3a680a7b7d8bcc9c420c274b8ecfcf26d9",
         "type": "github"
       },
       "original": {
@@ -757,11 +757,11 @@
         "tinted-zed": "tinted-zed"
       },
       "locked": {
-        "lastModified": 1798492694,
-        "narHash": "sha256-+D0I1g+VGB+kHhfW0Koe6z+LbgDRxLvIOaH/B6U2KPg=",
+        "lastModified": 1798667930,
+        "narHash": "sha256-D1ImdEZeEo4JKvNAq8fOH1mJ2DId03C7IizuLaQ15HE=",
         "owner": "nix-community",
         "repo": "stylix",
-        "rev": "2d4f87f98b0718cd801389d3f8ec07d6be43fa4a",
+        "rev": "49808b874996eaaa83cf252f04768272180b78d6",
         "type": "github"
       },
       "original": {
@@ -893,11 +893,11 @@
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
-        "lastModified": 1798587029,
-        "narHash": "sha256-HTLjD4Qp3RZ3AhrKmaMSeR4/qFUX8EKzK3Rpc5NHY2o=",
+        "lastModified": 1798681805,
+        "narHash": "sha256-/X4QJXWVyYDxWPuRsjGcxuV35lzZEVmjxbJ2R8NvN3g=",
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "f1a614449af2996c4ba33a54685dc494629218ba",
+        "rev": "71e0de9be2e27ff4e9d23d84d05cf1f8eb5f8a65",
         "type": "github"
       },
       "original": {
